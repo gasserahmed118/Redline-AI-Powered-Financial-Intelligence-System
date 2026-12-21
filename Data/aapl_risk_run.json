@@ -1,0 +1,158 @@
+{
+  "id": "run-b032d23b",
+  "name": "AAPL Risk Factor Changes",
+  "status": "needs_approval",
+  "startedAt": "2026-08-25T10:41:16Z",
+  "completedAt": "2026-08-25T10:41:41Z",
+  "companies": [
+    "AAPL"
+  ],
+  "ciks": [
+    "0000320193"
+  ],
+  "filings": 2,
+  "federalRegisterItems": 0,
+  "conflicts": 0,
+  "sample": false,
+  "dataSource": "live",
+  "analysisType": "risk_factor_changes",
+  "analysisTitle": "Risk Factor Changes",
+  "comparisonPeriod": "prior_comparable",
+  "sourcesRetrievedAt": "2026-08-25T10:41:21Z",
+  "failedStage": null,
+  "error": null,
+  "insufficientEvidence": false,
+  "timeline": [
+    {
+      "id": "s1",
+      "label": "Plan scope",
+      "lane": "orchestration",
+      "status": "complete",
+      "detail": "Risk Factor Changes \u00b7 AAPL",
+      "startedAt": "10:41:17",
+      "completedAt": "10:41:21"
+    },
+    {
+      "id": "s2",
+      "label": "Collect sources",
+      "lane": "collection",
+      "status": "complete",
+      "detail": "2 filings, 0 Federal Register notices, 4 section changes",
+      "startedAt": "10:41:21",
+      "completedAt": "10:41:22"
+    },
+    {
+      "id": "s3",
+      "label": "Compare filing language",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Filing language reviewed",
+      "startedAt": "10:41:22",
+      "completedAt": "10:41:28"
+    },
+    {
+      "id": "s4",
+      "label": "Check reported numbers",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Numbers lane not required for this task",
+      "startedAt": "10:41:22",
+      "completedAt": "10:41:28"
+    },
+    {
+      "id": "s5",
+      "label": "Assess regulatory exposure",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Regulatory coverage recorded",
+      "startedAt": "10:41:22",
+      "completedAt": "10:41:28"
+    },
+    {
+      "id": "s6",
+      "label": "Verify evidence",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Verified findings \u00b7 0 conflicts flagged",
+      "startedAt": "10:41:28",
+      "completedAt": "10:41:28"
+    },
+    {
+      "id": "s7",
+      "label": "Synthesize report",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Structured report synthesized",
+      "startedAt": "10:41:28",
+      "completedAt": "10:41:41"
+    },
+    {
+      "id": "s8",
+      "label": "Validate report",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Report validated against allowed evidence",
+      "startedAt": "10:41:41",
+      "completedAt": "10:41:41"
+    },
+    {
+      "id": "s9",
+      "label": "Safety check",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Safety check: requireapproval",
+      "startedAt": "10:41:41",
+      "completedAt": "10:41:41"
+    },
+    {
+      "id": "s10",
+      "label": "Prepare for review",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Report ready for human review",
+      "startedAt": "10:41:41",
+      "completedAt": "10:41:41"
+    }
+  ],
+  "liveFilings": [
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-Q",
+      "filingDate": "2026-07-31",
+      "accession": "0000320193-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorAccession": "0000320193-26-000013",
+      "priorFilingDate": "2026-05-01",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm"
+    },
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-K",
+      "filingDate": "2025-10-31",
+      "accession": "0000320193-25-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "priorAccession": null,
+      "priorFilingDate": null,
+      "priorUrl": null
+    }
+  ],
+  "coverage": {},
+  "kpiRows": [],
+  "riskDeltas": [
+    {
+      "changeType": "modified",
+      "heading": "Item 1A of the",
+      "excerpt": "Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms.",
+      "evidenceId": "ev-c723a86d8c",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "priorAccession": "0000320193-26-000013",
+      "filingDate": "2026-07-31"
+    }
+  ],
+  "materialEvents": []
+}

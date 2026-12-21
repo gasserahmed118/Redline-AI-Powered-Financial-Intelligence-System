@@ -1,0 +1,17 @@
+{
+  "runId": "run-846afcfc",
+  "mode": "live",
+  "dataSource": "live",
+  "modelResolved": "minimax/minimax-m3:free",
+  "planSlot": "A",
+  "routerTrace": [
+    {
+      "slot": "A",
+      "model": "minimax/minimax-m3:free",
+      "ok": true,
+      "reason": "accepted",
+      "latencyMs": 0
+    }
+  ],
+  "failedStage": null
+}

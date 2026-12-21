@@ -1,0 +1,250 @@
+{
+  "id": "run-25a2e5d8",
+  "name": "Executive Filing Brief \u00b7 AACIW",
+  "status": "needs_approval",
+  "startedAt": "2026-08-25T09:08:16Z",
+  "completedAt": "2026-08-25T09:08:28Z",
+  "companies": [
+    "AACIW"
+  ],
+  "ciks": [
+    "0002092897"
+  ],
+  "filings": 3,
+  "federalRegisterItems": 0,
+  "conflicts": 0,
+  "sample": false,
+  "dataSource": "live",
+  "analysisType": "executive_brief",
+  "analysisTitle": "Executive Filing Brief",
+  "comparisonPeriod": "prior_period",
+  "sourcesRetrievedAt": "2026-08-25T09:08:17Z",
+  "failedStage": null,
+  "error": null,
+  "insufficientEvidence": false,
+  "timeline": [
+    {
+      "id": "s1",
+      "label": "Plan scope",
+      "lane": "orchestration",
+      "status": "complete",
+      "detail": "Executive Filing Brief \u00b7 AACIW",
+      "startedAt": "09:08:17",
+      "completedAt": "09:08:17"
+    },
+    {
+      "id": "s2",
+      "label": "Collect sources",
+      "lane": "collection",
+      "status": "complete",
+      "detail": "3 filings, 0 Federal Register notices, 4 section changes",
+      "startedAt": "09:08:17",
+      "completedAt": "09:08:22"
+    },
+    {
+      "id": "s3",
+      "label": "Compare filing language",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Filing language reviewed",
+      "startedAt": "09:08:22",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s4",
+      "label": "Check reported numbers",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Reported numbers checked",
+      "startedAt": "09:08:22",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s5",
+      "label": "Assess regulatory exposure",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Regulatory coverage recorded",
+      "startedAt": "09:08:22",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s6",
+      "label": "Verify evidence",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Verified findings \u00b7 0 conflicts flagged",
+      "startedAt": "09:08:28",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s7",
+      "label": "Draft briefing",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Drafted 2 claims",
+      "startedAt": "09:08:28",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s8",
+      "label": "Challenge findings",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Claims accepted",
+      "startedAt": "09:08:28",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s9",
+      "label": "Safety check",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Safety check: requireapproval",
+      "startedAt": "09:08:28",
+      "completedAt": "09:08:28"
+    },
+    {
+      "id": "s10",
+      "label": "Prepare for review",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Briefing ready for reviewer approval",
+      "startedAt": "09:08:28",
+      "completedAt": "09:08:28"
+    }
+  ],
+  "liveFilings": [
+    {
+      "ticker": "AACIW",
+      "cik": "0002092897",
+      "form": "10-Q",
+      "filingDate": "2026-08-12",
+      "accession": "0001193125-26-346822",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526346822/d137286d10q.htm",
+      "priorAccession": "0001193125-26-214833",
+      "priorFilingDate": "2026-05-08",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526214833/d77851d10q.htm"
+    },
+    {
+      "ticker": "AACIW",
+      "cik": "0002092897",
+      "form": "10-K",
+      "filingDate": "2026-03-20",
+      "accession": "0001193125-26-117694",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526117694/d107030d10k.htm",
+      "priorAccession": null,
+      "priorFilingDate": null,
+      "priorUrl": null
+    },
+    {
+      "ticker": "AACIW",
+      "cik": "0002092897",
+      "form": "8-K",
+      "filingDate": "2026-03-16",
+      "accession": "0001193125-26-108609",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+      "priorAccession": "0001193125-26-072073",
+      "priorFilingDate": "2026-02-25",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526072073/d55189d8k.htm"
+    }
+  ],
+  "coverage": {
+    "federalRegister": {
+      "status": "empty",
+      "query": "\"Armada Acquisition Corp. III\" OR AACIW (securities OR disclosure OR export OR semiconductor OR automotive)",
+      "retrievedAt": "2026-08-25T09:08:22Z",
+      "ticker": "AACIW",
+      "cik": "0002092897"
+    }
+  },
+  "kpiRows": [
+    {
+      "metric": "Net income",
+      "concept": "NetIncomeLoss",
+      "unit": "USD",
+      "currentValue": 2390876.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": 423410.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": 1967466.0,
+      "pctChange": 464.6715949080088,
+      "verified": true
+    },
+    {
+      "metric": "Cash",
+      "concept": "Cash",
+      "unit": "USD",
+      "currentValue": 708174.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": 903352.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": -195178.0,
+      "pctChange": -21.605974193891196,
+      "verified": true
+    },
+    {
+      "metric": "Operating cash flow",
+      "concept": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "currentValue": -463567.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": -295209.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": -168358.0,
+      "pctChange": -57.03010409574234,
+      "verified": true
+    },
+    {
+      "metric": "Operating income",
+      "concept": "OperatingIncomeLoss",
+      "unit": "USD",
+      "currentValue": -681352.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": -373484.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": -307868.0,
+      "pctChange": -82.43137590900815,
+      "verified": true
+    }
+  ],
+  "riskDeltas": [],
+  "materialEvents": [
+    {
+      "item": "8.01",
+      "event": "Item\u20098.01",
+      "date": "2026-03-16",
+      "significance": "Current report item disclosed in an 8-K.",
+      "evidenceId": "ev-9423bca5c5",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+      "cik": "0002092897",
+      "accession": "0001193125-26-108609"
+    },
+    {
+      "item": "9.01",
+      "event": "Item\u20099.01.",
+      "date": "2026-03-16",
+      "significance": "Current report item disclosed in an 8-K.",
+      "evidenceId": "ev-f299805a21",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+      "cik": "0002092897",
+      "accession": "0001193125-26-108609"
+    }
+  ]
+}

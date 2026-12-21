@@ -1,0 +1,269 @@
+{
+  "id": "run-a50060bf",
+  "name": "Earnings & KPI Review \u00b7 AAPL",
+  "status": "needs_approval",
+  "startedAt": "2026-08-25T08:58:22Z",
+  "completedAt": "2026-08-25T08:58:36Z",
+  "companies": [
+    "AAPL"
+  ],
+  "ciks": [
+    "0000320193"
+  ],
+  "filings": 2,
+  "federalRegisterItems": 0,
+  "conflicts": 0,
+  "sample": false,
+  "dataSource": "live",
+  "analysisType": "earnings_kpi",
+  "analysisTitle": "Earnings & KPI Review",
+  "comparisonPeriod": "prior_period",
+  "sourcesRetrievedAt": "2026-08-25T08:58:29Z",
+  "failedStage": null,
+  "error": null,
+  "insufficientEvidence": false,
+  "timeline": [
+    {
+      "id": "s1",
+      "label": "Plan scope",
+      "lane": "orchestration",
+      "status": "complete",
+      "detail": "Earnings & KPI Review \u00b7 AAPL",
+      "startedAt": "08:58:23",
+      "completedAt": "08:58:29"
+    },
+    {
+      "id": "s2",
+      "label": "Collect sources",
+      "lane": "collection",
+      "status": "complete",
+      "detail": "2 filings, 0 Federal Register notices, 4 section changes",
+      "startedAt": "08:58:29",
+      "completedAt": "08:58:30"
+    },
+    {
+      "id": "s3",
+      "label": "Compare filing language",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Filing language reviewed",
+      "startedAt": "08:58:30",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s4",
+      "label": "Check reported numbers",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Reported numbers checked",
+      "startedAt": "08:58:30",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s5",
+      "label": "Assess regulatory exposure",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Regulatory coverage recorded",
+      "startedAt": "08:58:30",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s6",
+      "label": "Verify evidence",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Verified findings \u00b7 0 conflicts flagged",
+      "startedAt": "08:58:36",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s7",
+      "label": "Draft briefing",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Drafted 2 claims",
+      "startedAt": "08:58:36",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s8",
+      "label": "Challenge findings",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Claims accepted",
+      "startedAt": "08:58:36",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s9",
+      "label": "Safety check",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Safety check: requireapproval",
+      "startedAt": "08:58:36",
+      "completedAt": "08:58:36"
+    },
+    {
+      "id": "s10",
+      "label": "Prepare for review",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Briefing ready for reviewer approval",
+      "startedAt": "08:58:36",
+      "completedAt": "08:58:36"
+    }
+  ],
+  "liveFilings": [
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-Q",
+      "filingDate": "2026-07-31",
+      "accession": "0000320193-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorAccession": "0000320193-26-000013",
+      "priorFilingDate": "2026-05-01",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm"
+    },
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-K",
+      "filingDate": "2025-10-31",
+      "accession": "0000320193-25-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "priorAccession": null,
+      "priorFilingDate": null,
+      "priorUrl": null
+    }
+  ],
+  "coverage": {},
+  "kpiRows": [
+    {
+      "metric": "Revenue",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "currentValue": 364357000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 254940000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 109417000000.0,
+      "pctChange": 42.918725974739154,
+      "verified": true
+    },
+    {
+      "metric": "Net income",
+      "concept": "NetIncomeLoss",
+      "unit": "USD",
+      "currentValue": 101464000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 71675000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 29789000000.0,
+      "pctChange": 41.561213812347404,
+      "verified": true
+    },
+    {
+      "metric": "EPS (diluted)",
+      "concept": "EarningsPerShareDiluted",
+      "unit": "USD/shares",
+      "currentValue": 6.88,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 4.85,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 2.03,
+      "pctChange": 41.855670103092784,
+      "verified": true
+    },
+    {
+      "metric": "Cash",
+      "concept": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "currentValue": 39544000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 45572000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": -6028000000.0,
+      "pctChange": -13.227420345826385,
+      "verified": true
+    },
+    {
+      "metric": "Operating cash flow",
+      "concept": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "currentValue": 116996000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 82627000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 34369000000.0,
+      "pctChange": 41.59536229077662,
+      "verified": true
+    },
+    {
+      "metric": "Gross profit",
+      "concept": "GrossProfit",
+      "unit": "USD",
+      "currentValue": 178782000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 124012000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 54770000000.0,
+      "pctChange": 44.16508079863239,
+      "verified": true
+    },
+    {
+      "metric": "Operating income",
+      "concept": "OperatingIncomeLoss",
+      "unit": "USD",
+      "currentValue": 122432000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 86737000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 35695000000.0,
+      "pctChange": 41.15314110471886,
+      "verified": true
+    }
+  ],
+  "riskDeltas": [
+    {
+      "changeType": "modified",
+      "heading": "Item 1A of the",
+      "excerpt": "--- +++ @@ -1,34 +1,32 @@ -Item 1A of the 2025 Form 10-K under the heading \u201cRisk Factors.\u201d Except as set forth below, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. -The Company\u2019s products and services may be affected from time to time by design and manufacturing defects that could materially adversely affect the Company\u2019s business and result in harm to the Company\u2019s reputation. -The Company offers complex hardware and software\u2026",
+      "evidenceId": "ev-e94092f583",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "filingDate": "2026-07-31"
+    }
+  ],
+  "materialEvents": []
+}

@@ -1,0 +1,351 @@
+{
+  "runId": "run-b032d23b",
+  "title": "Risk Factor Changes \u00b7 AAPL",
+  "generatedAt": "2026-08-25T10:41:28Z",
+  "executiveSummary": "Apple's Q3 FY2026 10-Q (filed 2026-07-31) reports no material changes to risk factors since the 2025 Form 10-K, with Item 1A incorporated by reference. A single modification is a forward-looking addition tying future operating results to the company's ability to secure components and computing resources on reasonable terms, signaling continued supply-chain dependency concerns.",
+  "claims": [
+    {
+      "id": "clm-1",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "fact \u00b7 medium confidence",
+      "text": "Apple states there have been no material changes to the Company's risk factors since the 2025 Form 10-K, with Q2 FY2026 10-Q Item 1A incorporated by reference into the Q3 FY2026 10-Q.",
+      "whyItMatters": "Confirms continuity of the risk profile reported in the FY2025 10-K and indicates no new risk categories have emerged through Q3 FY2026.",
+      "whyItMattersKind": "fact",
+      "followUps": [],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "filing-0000320193-26-000020",
+          "label": "10-Q current filing",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "10-Q current filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "there have been no material changes to the Company's risk factors since the 2025 Form 10-K",
+          "cik": "0000320193"
+        }
+      ]
+    },
+    {
+      "id": "clm-2",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "fact \u00b7 medium confidence",
+      "text": "New forward-looking sentence added: future operating results depend on Apple's ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms.",
+      "whyItMatters": "Elevates supply-chain concentration risk as an explicit, current-period emphasis, referencing both physical components and computing resources (e.g., AI/ML capacity).",
+      "whyItMattersKind": "fact",
+      "followUps": [],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "filing-0000320193-26-000020",
+          "label": "10-Q current filing",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "10-Q current filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Future operating results depend upon the Company's ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms.",
+          "cik": "0000320193"
+        }
+      ]
+    },
+    {
+      "id": "clm-3",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "inference \u00b7 medium confidence",
+      "text": "The addition is consistent with the FY2025 10-K risk factor language identifying dependence on components (including advanced semiconductors) from single or limited suppliers, but the Q3 FY2026 10-Q refines framing toward 'computing resources' alongside physical components.",
+      "whyItMatters": "Suggests management is broadening the supply-risk discussion to explicitly include compute/AI infrastructure, not just hardware bill-of-materials components.",
+      "whyItMattersKind": "inference",
+      "followUps": [],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "filing-0000320193-26-000020",
+          "label": "10-Q current filing",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "10-Q current filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein",
+          "cik": "0000320193"
+        },
+        {
+          "id": "filing-0000320193-25-000079",
+          "label": "10-K current filing",
+          "source": "0000320193-25-000079",
+          "type": "edgar_html",
+          "section": "10-K current filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "excerpt": "Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein",
+          "cik": "0000320193"
+        }
+      ]
+    },
+    {
+      "id": "clm-4",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "fact \u00b7 medium confidence",
+      "text": "The Q3 FY2026 10-Q explicitly incorporates Item 1A of the Q2 FY2026 Form 10-Q by reference, meaning investors must read both filings together to track the full current risk-factor narrative.",
+      "whyItMatters": "Creates a layered disclosure structure; missing either the FY2025 10-K or the Q2 FY2026 10-Q could result in an incomplete view of stated risks.",
+      "whyItMattersKind": "fact",
+      "followUps": [],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "filing-0000320193-26-000020",
+          "label": "10-Q current filing",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "10-Q current filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein",
+          "cik": "0000320193"
+        },
+        {
+          "id": "filing-prior-0000320193-26-000013",
+          "label": "10-Q comparable filing",
+          "source": "0000320193-26-000013",
+          "type": "edgar_html",
+          "section": "10-Q comparable filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+          "excerpt": "Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein",
+          "cik": "0000320193"
+        }
+      ]
+    }
+  ],
+  "analysisType": "risk_factor_changes",
+  "analysisTitle": "Risk Factor Changes",
+  "comparisonPeriod": "prior_comparable",
+  "analysisKind": "live",
+  "kpiRows": [],
+  "reportDocument": {
+    "meta": {
+      "company_name": "Apple Inc.",
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "analysis_type": "risk_factor_changes",
+      "analysis_title": "Risk Factor Changes",
+      "comparison_mode": "prior_comparable",
+      "generated_at": "2026-08-25T10:41:28Z",
+      "analysis_kind": "live",
+      "audience_roles": [
+        "Legal",
+        "Compliance"
+      ]
+    },
+    "executive_summary": "Apple's Q3 FY2026 10-Q (filed 2026-07-31) reports no material changes to risk factors since the 2025 Form 10-K, with Item 1A incorporated by reference. A single modification is a forward-looking addition tying future operating results to the company's ability to secure components and computing resources on reasonable terms, signaling continued supply-chain dependency concerns.",
+    "kpi_comparisons": [],
+    "findings": [
+      {
+        "title": "Item 1A Risk Factors \u2013 No Material Change Disclosure",
+        "body": "Apple states there have been no material changes to the Company's risk factors since the 2025 Form 10-K, with Q2 FY2026 10-Q Item 1A incorporated by reference into the Q3 FY2026 10-Q.",
+        "why_it_matters": "Confirms continuity of the risk profile reported in the FY2025 10-K and indicates no new risk categories have emerged through Q3 FY2026.",
+        "fact_or_inference": "fact",
+        "confidence": "medium",
+        "source_ids": [
+          "filing-0000320193-26-000020"
+        ],
+        "status": "verified",
+        "category": null,
+        "severity": "medium",
+        "excerpt": "there have been no material changes to the Company's risk factors since the 2025 Form 10-K"
+      },
+      {
+        "title": "Added Language \u2013 Components and Computing Resources Sourcing",
+        "body": "New forward-looking sentence added: future operating results depend on Apple's ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms.",
+        "why_it_matters": "Elevates supply-chain concentration risk as an explicit, current-period emphasis, referencing both physical components and computing resources (e.g., AI/ML capacity).",
+        "fact_or_inference": "fact",
+        "confidence": "medium",
+        "source_ids": [
+          "filing-0000320193-26-000020"
+        ],
+        "status": "verified",
+        "category": null,
+        "severity": "medium",
+        "excerpt": "Future operating results depend upon the Company's ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms."
+      },
+      {
+        "title": "Supply-Chain Dependency Theme Reinforced",
+        "body": "The addition is consistent with the FY2025 10-K risk factor language identifying dependence on components (including advanced semiconductors) from single or limited suppliers, but the Q3 FY2026 10-Q refines framing toward 'computing resources' alongside physical components.",
+        "why_it_matters": "Suggests management is broadening the supply-risk discussion to explicitly include compute/AI infrastructure, not just hardware bill-of-materials components.",
+        "fact_or_inference": "inference",
+        "confidence": "medium",
+        "source_ids": [
+          "filing-0000320193-26-000020",
+          "filing-0000320193-25-000079"
+        ],
+        "status": "verified",
+        "category": null,
+        "severity": "medium",
+        "excerpt": "Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein"
+      },
+      {
+        "title": "Cross-Reference to Prior 10-Q",
+        "body": "The Q3 FY2026 10-Q explicitly incorporates Item 1A of the Q2 FY2026 Form 10-Q by reference, meaning investors must read both filings together to track the full current risk-factor narrative.",
+        "why_it_matters": "Creates a layered disclosure structure; missing either the FY2025 10-K or the Q2 FY2026 10-Q could result in an incomplete view of stated risks.",
+        "fact_or_inference": "fact",
+        "confidence": "medium",
+        "source_ids": [
+          "filing-0000320193-26-000020",
+          "filing-prior-0000320193-26-000013"
+        ],
+        "status": "verified",
+        "category": null,
+        "severity": "medium",
+        "excerpt": "Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein"
+      }
+    ],
+    "analyst_actions": [
+      "Pull the FY2025 10-K Item 1A and the Q2 FY2026 10-Q Item 1A to compare full risk-factor language against the Q3 FY2026 10-Q incorporation statement.",
+      "Flag the 'computing resources' phrasing as a watch-item for any subsequent 10-K revision, given potential AI/ML compute exposure.",
+      "Compare supplier concentration disclosures (10-K) with any segment-level cost commentary to test the supply-risk emphasis.",
+      "Confirm no Item 1A changes were disclosed in the Q1 FY2026 10-Q to establish the quarter in which the components/computing-resources language was first added."
+    ],
+    "recommended_audience_roles": [
+      "equity_analyst",
+      "supply_chain_analyst",
+      "ai_compute_analyst",
+      "risk_compliance"
+    ],
+    "sources": [
+      {
+        "source_id": "filing-0000320193-26-000020",
+        "form": "10-Q",
+        "filing_date": "2026-07-31",
+        "accession": "0000320193-26-000020",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+        "role": "current",
+        "label": "10-Q current filing",
+        "cik": "0000320193"
+      },
+      {
+        "source_id": "filing-prior-0000320193-26-000013",
+        "form": "10-Q",
+        "filing_date": "2026-05-01",
+        "accession": "0000320193-26-000013",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+        "role": "comparable",
+        "label": "10-Q comparable filing",
+        "cik": "0000320193"
+      },
+      {
+        "source_id": "filing-0000320193-25-000079",
+        "form": "10-K",
+        "filing_date": "2025-10-31",
+        "accession": "0000320193-25-000079",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+        "role": "current",
+        "label": "10-K current filing",
+        "cik": "0000320193"
+      }
+    ],
+    "coverage_notes": [
+      "Only a single risk-factor delta was provided in the input; other Item 1A modifications in the Q2 FY2026 10-Q versus FY2025 10-K are not detailed in the supplied evidence set.",
+      "The verified claim seed regarding 'heightened component supply constraints... expected to intensify' is partially supported by the added language but the intensifying-trend claim is not directly stated in the provided excerpt; treat as inference, not fact.",
+      "Market risk (Item 3 reference) is also reported as materially unchanged for the first nine months of 2026, per Item 7A."
+    ],
+    "page_outline": [
+      "Cover",
+      "Overview",
+      "Executive summary",
+      "Risk factor changes",
+      "Why it matters",
+      "Analyst actions",
+      "Source appendix"
+    ]
+  },
+  "recommendedAudienceRoles": [
+    "equity_analyst",
+    "supply_chain_analyst",
+    "ai_compute_analyst",
+    "risk_compliance"
+  ],
+  "analystActions": [
+    "Pull the FY2025 10-K Item 1A and the Q2 FY2026 10-Q Item 1A to compare full risk-factor language against the Q3 FY2026 10-Q incorporation statement.",
+    "Flag the 'computing resources' phrasing as a watch-item for any subsequent 10-K revision, given potential AI/ML compute exposure.",
+    "Compare supplier concentration disclosures (10-K) with any segment-level cost commentary to test the supply-risk emphasis.",
+    "Confirm no Item 1A changes were disclosed in the Q1 FY2026 10-Q to establish the quarter in which the components/computing-resources language was first added."
+  ],
+  "coverageNotes": [
+    "Only a single risk-factor delta was provided in the input; other Item 1A modifications in the Q2 FY2026 10-Q versus FY2025 10-K are not detailed in the supplied evidence set.",
+    "The verified claim seed regarding 'heightened component supply constraints... expected to intensify' is partially supported by the added language but the intensifying-trend claim is not directly stated in the provided excerpt; treat as inference, not fact.",
+    "Market risk (Item 3 reference) is also reported as materially unchanged for the first nine months of 2026, per Item 7A."
+  ],
+  "sources": [
+    {
+      "source_id": "filing-0000320193-26-000020",
+      "form": "10-Q",
+      "filing_date": "2026-07-31",
+      "accession": "0000320193-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "role": "current",
+      "label": "10-Q current filing",
+      "cik": "0000320193"
+    },
+    {
+      "source_id": "filing-prior-0000320193-26-000013",
+      "form": "10-Q",
+      "filing_date": "2026-05-01",
+      "accession": "0000320193-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+      "role": "comparable",
+      "label": "10-Q comparable filing",
+      "cik": "0000320193"
+    },
+    {
+      "source_id": "filing-0000320193-25-000079",
+      "form": "10-K",
+      "filing_date": "2025-10-31",
+      "accession": "0000320193-25-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "role": "current",
+      "label": "10-K current filing",
+      "cik": "0000320193"
+    }
+  ],
+  "riskDeltas": [
+    {
+      "changeType": "modified",
+      "heading": "Item 1A of the",
+      "excerpt": "Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms.",
+      "evidenceId": "ev-c723a86d8c",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "priorAccession": "0000320193-26-000013",
+      "filingDate": "2026-07-31"
+    }
+  ],
+  "materialEvents": [],
+  "coverage": {},
+  "sourcesRetrievedAt": "2026-08-25T10:41:21Z"
+}

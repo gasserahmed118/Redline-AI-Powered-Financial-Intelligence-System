@@ -1,0 +1,397 @@
+{
+  "runId": "run-a50060bf",
+  "title": "Earnings & KPI Review \u00b7 AAPL",
+  "generatedAt": "2026-08-25T08:58:36Z",
+  "executiveSummary": "Earnings & KPI Review for AAPL produced 10 evidence-linked findings. Verified financial facts and source excerpts are separated from analyst inferences.",
+  "claims": [
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Revenue was 364357000000.0 USD for 2026-06-27, versus 254940000000.0 USD in 2026-03-28 (+42.9%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-1"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Net income was 101464000000.0 USD for 2026-06-27, versus 71675000000.0 USD in 2026-03-28 (+41.6%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-2"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "EPS (diluted) was 6.88 USD/shares for 2026-06-27, versus 4.85 USD/shares in 2026-03-28 (+41.9%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-3"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Cash was 39544000000.0 USD for 2026-06-27, versus 45572000000.0 USD in 2026-03-28 (-13.2%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-4"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Operating cash flow was 116996000000.0 USD for 2026-06-27, versus 82627000000.0 USD in 2026-03-28 (+41.6%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-5"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Gross profit was 178782000000.0 USD for 2026-06-27, versus 124012000000.0 USD in 2026-03-28 (+44.2%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-6"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Operating income was 122432000000.0 USD for 2026-06-27, versus 86737000000.0 USD in 2026-03-28 (+41.2%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [],
+      "id": "clm-7"
+    },
+    {
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Risk-factor language changed versus prior period",
+      "text": "Risk factor language was modified in Item 1A of the.",
+      "whyItMatters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup \u2014 confirm which.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Is the change a new business exposure or a restatement of existing language?",
+        "Does the next earnings call address this risk factor?"
+      ],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-8",
+          "label": "Item 1A of the",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "Item 1A of the",
+          "span": "--- +++ @@ -1,34 +1,32 @@ -Item 1A of the 2025 Form 10-K under the heading \u201cRisk",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "--- +++ @@ -1,34 +1,32 @@ -Item 1A of the 2025 Form 10-K under the heading \u201cRisk Factors.\u201d Except as set forth below, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. -The Company\u2019s products and services may be affected from time to time",
+          "form": "10-K",
+          "accession": "0000320193-26-000020",
+          "cik": "0000320193"
+        }
+      ],
+      "id": "clm-8"
+    },
+    {
+      "id": "clm-9",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Risk-factor language changed versus prior period",
+      "text": "Apple's Q3 FY2026 10-Q (period ended June 27, 2026) discloses no material changes to critical accounting estimates or market risk versus the 2025 Form 10-K; risk factors updated to add a design/manufacturing defects disclosure; share repurchases of ~79.6M shares for ~$24.0B during the quarter at avg ~$296-297, leaving ~$38.0B remaining under the May 2025 $100B program (with an additional $100B program announced April 30, 2026); disclosure controls were effective as of June 27, 2026.",
+      "whyItMatters": "This disclosure may affect near-term narrative, risk posture, or financial interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Confirm whether management commentary restates or expands this point.",
+        "Check whether the next filing updates the same section or metric."
+      ],
+      "badges": [
+        {
+          "state": "unverified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-0-0",
+          "label": "Item 8",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "page": null,
+          "section": "Item 8",
+          "span": "Item 8 of the 2025 Form 10-K describe the significant accounting policies and me",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Item 8 of the 2025 Form 10-K describe the significant accounting policies and methods used in the preparation of the Com",
+          "form": "10-Q",
+          "filingDate": "2026-07-31",
+          "accession": "0000320193-26-000020",
+          "cik": null
+        }
+      ]
+    },
+    {
+      "id": "clm-10",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "low",
+      "priorityRationale": "Default priority from limited corroborating signals",
+      "text": "During Q3 2026 (three months ended June 27, 2026), Apple repurchased 79.611 million shares of common stock for a total of $38.0 billion; remaining authorization under the May 2025 $100B program was $38.0 billion at quarter-end, with a new additional $100B repurchase program announced on April 30, 2026.",
+      "whyItMatters": "This disclosure may affect near-term narrative, risk posture, or financial interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Confirm whether management commentary restates or expands this point.",
+        "Check whether the next filing updates the same section or metric."
+      ],
+      "badges": [
+        {
+          "state": "unverified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-1-0",
+          "label": "Item 8",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "page": null,
+          "section": "Item 8",
+          "span": "Item 8 of the 2025 Form 10-K describe the significant accounting policies and me",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Item 8 of the 2025 Form 10-K describe the significant accounting policies and methods used in the preparation of the Com",
+          "form": "10-Q",
+          "filingDate": "2026-07-31",
+          "accession": "0000320193-26-000020",
+          "cik": null
+        }
+      ]
+    }
+  ],
+  "analysisType": "earnings_kpi",
+  "analysisTitle": "Earnings & KPI Review",
+  "analysisKind": "live",
+  "sourcesRetrievedAt": "2026-08-25T08:58:29Z",
+  "comparisonPeriod": "prior_period",
+  "kpiRows": [
+    {
+      "metric": "Revenue",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "currentValue": 364357000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 254940000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 109417000000.0,
+      "pctChange": 42.918725974739154,
+      "verified": true
+    },
+    {
+      "metric": "Net income",
+      "concept": "NetIncomeLoss",
+      "unit": "USD",
+      "currentValue": 101464000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 71675000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 29789000000.0,
+      "pctChange": 41.561213812347404,
+      "verified": true
+    },
+    {
+      "metric": "EPS (diluted)",
+      "concept": "EarningsPerShareDiluted",
+      "unit": "USD/shares",
+      "currentValue": 6.88,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 4.85,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 2.03,
+      "pctChange": 41.855670103092784,
+      "verified": true
+    },
+    {
+      "metric": "Cash",
+      "concept": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "currentValue": 39544000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 45572000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": -6028000000.0,
+      "pctChange": -13.227420345826385,
+      "verified": true
+    },
+    {
+      "metric": "Operating cash flow",
+      "concept": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "currentValue": 116996000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 82627000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 34369000000.0,
+      "pctChange": 41.59536229077662,
+      "verified": true
+    },
+    {
+      "metric": "Gross profit",
+      "concept": "GrossProfit",
+      "unit": "USD",
+      "currentValue": 178782000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 124012000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 54770000000.0,
+      "pctChange": 44.16508079863239,
+      "verified": true
+    },
+    {
+      "metric": "Operating income",
+      "concept": "OperatingIncomeLoss",
+      "unit": "USD",
+      "currentValue": 122432000000.0,
+      "currentPeriod": "2026-06-27",
+      "currentForm": "10-Q",
+      "currentAccession": "0000320193-26-000020",
+      "priorValue": 86737000000.0,
+      "priorPeriod": "2026-03-28",
+      "priorForm": "10-Q",
+      "priorAccession": "0000320193-26-000013",
+      "delta": 35695000000.0,
+      "pctChange": 41.15314110471886,
+      "verified": true
+    }
+  ],
+  "riskDeltas": [
+    {
+      "changeType": "modified",
+      "heading": "Item 1A of the",
+      "excerpt": "--- +++ @@ -1,34 +1,32 @@ -Item 1A of the 2025 Form 10-K under the heading \u201cRisk Factors.\u201d Except as set forth below, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. -The Company\u2019s products and services may be affected from time to time by design and manufacturing defects that could materially adversely affect the Company\u2019s business and result in harm to the Company\u2019s reputation. -The Company offers complex hardware and software\u2026",
+      "evidenceId": "ev-e94092f583",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "filingDate": "2026-07-31"
+    }
+  ],
+  "materialEvents": [],
+  "coverage": {}
+}

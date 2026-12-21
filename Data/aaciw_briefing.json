@@ -1,0 +1,358 @@
+{
+  "runId": "run-25a2e5d8",
+  "title": "Executive Filing Brief \u00b7 AACIW",
+  "generatedAt": "2026-08-25T09:08:28Z",
+  "executiveSummary": "Executive Filing Brief for AACIW produced 7 evidence-linked findings. Federal Register coverage: no relevant notices were found in the lookback window. That is coverage metadata, not a risk finding. Verified financial facts and source excerpts are separated from analyst inferences.",
+  "claims": [
+    {
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Net income was 2390876.0 USD for 2026-06-30, versus 423410.0 USD in 2026-03-31 (+464.7%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-1",
+          "label": "10-Q Net income",
+          "source": "0001193125-26-346822",
+          "type": "edgar_html",
+          "section": "10-Q Net income",
+          "span": "Net income was 2390876.0 USD for 2026-06-30, versus 423410.0 USD in 2026-03-31 (",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526346822/d137286d10q.htm",
+          "excerpt": "Net income was 2390876.0 USD for 2026-06-30, versus 423410.0 USD in 2026-03-31 (+464.7%).",
+          "form": "10-Q",
+          "accession": "0001193125-26-346822",
+          "cik": "0002092897"
+        }
+      ],
+      "id": "clm-1"
+    },
+    {
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Cash was 708174.0 USD for 2026-06-30, versus 903352.0 USD in 2026-03-31 (-21.6%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-2",
+          "label": "10-Q Cash",
+          "source": "0001193125-26-346822",
+          "type": "edgar_html",
+          "section": "10-Q Cash",
+          "span": "Cash was 708174.0 USD for 2026-06-30, versus 903352.0 USD in 2026-03-31 (-21.6%)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526346822/d137286d10q.htm",
+          "excerpt": "Cash was 708174.0 USD for 2026-06-30, versus 903352.0 USD in 2026-03-31 (-21.6%).",
+          "form": "10-Q",
+          "accession": "0001193125-26-346822",
+          "cik": "0002092897"
+        }
+      ],
+      "id": "clm-2"
+    },
+    {
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Operating cash flow was -463567.0 USD for 2026-06-30, versus -295209.0 USD in 2026-03-31 (-57.0%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-3",
+          "label": "10-Q Operating cash flow",
+          "source": "0001193125-26-346822",
+          "type": "edgar_html",
+          "section": "10-Q Operating cash flow",
+          "span": "Operating cash flow was -463567.0 USD for 2026-06-30, versus -295209.0 USD in 20",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526346822/d137286d10q.htm",
+          "excerpt": "Operating cash flow was -463567.0 USD for 2026-06-30, versus -295209.0 USD in 2026-03-31 (-57.0%).",
+          "form": "10-Q",
+          "accession": "0001193125-26-346822",
+          "cik": "0002092897"
+        }
+      ],
+      "id": "clm-3"
+    },
+    {
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "medium",
+      "priorityRationale": "Includes a verified financial fact",
+      "text": "Operating income was -681352.0 USD for 2026-06-30, versus -373484.0 USD in 2026-03-31 (-82.4%).",
+      "whyItMatters": "Period-over-period movement in a tagged financial fact can change earnings interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Does management commentary explain this movement?",
+        "Should the next model update use this tagged period rather than a press-release figure?"
+      ],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-4",
+          "label": "10-Q Operating income",
+          "source": "0001193125-26-346822",
+          "type": "edgar_html",
+          "section": "10-Q Operating income",
+          "span": "Operating income was -681352.0 USD for 2026-06-30, versus -373484.0 USD in 2026-",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526346822/d137286d10q.htm",
+          "excerpt": "Operating income was -681352.0 USD for 2026-06-30, versus -373484.0 USD in 2026-03-31 (-82.4%).",
+          "form": "10-Q",
+          "accession": "0001193125-26-346822",
+          "cik": "0002092897"
+        }
+      ],
+      "id": "clm-4"
+    },
+    {
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "medium",
+      "priorityRationale": "Current-report (8-K) event",
+      "text": "8-K Item 8.01 disclosed Item\u20098.01 on 2026-03-16.",
+      "whyItMatters": "Current report item disclosed in an 8-K.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "What follow-on filing or press release completes this event?",
+        "Does this item change the earnings or risk-factor narrative?"
+      ],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-5",
+          "label": "Item 8.01",
+          "source": "0001193125-26-108609",
+          "type": "edgar_html",
+          "section": "Item 8.01",
+          "span": "Current report item disclosed in an 8-K.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+          "excerpt": "Current report item disclosed in an 8-K.",
+          "form": "8-K",
+          "accession": "0001193125-26-108609",
+          "cik": "0002092897"
+        }
+      ],
+      "id": "clm-5"
+    },
+    {
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "medium",
+      "priorityRationale": "Current-report (8-K) event",
+      "text": "8-K Item 9.01 disclosed Item\u20099.01. on 2026-03-16.",
+      "whyItMatters": "Current report item disclosed in an 8-K.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "What follow-on filing or press release completes this event?",
+        "Does this item change the earnings or risk-factor narrative?"
+      ],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-seed-6",
+          "label": "Item 9.01",
+          "source": "0001193125-26-108609",
+          "type": "edgar_html",
+          "section": "Item 9.01",
+          "span": "Current report item disclosed in an 8-K.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+          "excerpt": "Current report item disclosed in an 8-K.",
+          "form": "8-K",
+          "accession": "0001193125-26-108609",
+          "cik": "0002092897"
+        }
+      ],
+      "id": "clm-6"
+    },
+    {
+      "id": "clm-7",
+      "company": "AACIW",
+      "cik": "0002092897",
+      "severity": "low",
+      "priorityRationale": "Default priority from limited corroborating signals",
+      "text": "Armada Acquisition Corp. III is a pre-revenue blank-check SPAC that has not yet engaged in operations or generated revenues, with activities since inception (September 19, 2025) limited to organizational matters, preparation for its IPO, and identification of a Business Combination target. The company relies on its Sponsor (Armada Sponsor III LLC) for office space and administrative services at $19,000 per month.",
+      "whyItMatters": "This disclosure may affect near-term narrative, risk posture, or financial interpretation.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Confirm whether management commentary restates or expands this point.",
+        "Check whether the next filing updates the same section or metric."
+      ],
+      "badges": [
+        {
+          "state": "unverified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "cit-0-0",
+          "label": "Item 2",
+          "source": "0001193125-26-346822",
+          "type": "edgar_html",
+          "page": null,
+          "section": "Item 2",
+          "span": "Item 2. Management\u2019s Discussion and Analysis of Financial Condition and Results ",
+          "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526346822/d137286d10q.htm",
+          "excerpt": "Item 2. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations References in this report ",
+          "form": "10-Q",
+          "filingDate": "2026-08-12",
+          "accession": "0001193125-26-346822",
+          "cik": null
+        }
+      ]
+    }
+  ],
+  "analysisType": "executive_brief",
+  "analysisTitle": "Executive Filing Brief",
+  "analysisKind": "live",
+  "sourcesRetrievedAt": "2026-08-25T09:08:17Z",
+  "comparisonPeriod": "prior_period",
+  "kpiRows": [
+    {
+      "metric": "Net income",
+      "concept": "NetIncomeLoss",
+      "unit": "USD",
+      "currentValue": 2390876.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": 423410.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": 1967466.0,
+      "pctChange": 464.6715949080088,
+      "verified": true
+    },
+    {
+      "metric": "Cash",
+      "concept": "Cash",
+      "unit": "USD",
+      "currentValue": 708174.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": 903352.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": -195178.0,
+      "pctChange": -21.605974193891196,
+      "verified": true
+    },
+    {
+      "metric": "Operating cash flow",
+      "concept": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "currentValue": -463567.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": -295209.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": -168358.0,
+      "pctChange": -57.03010409574234,
+      "verified": true
+    },
+    {
+      "metric": "Operating income",
+      "concept": "OperatingIncomeLoss",
+      "unit": "USD",
+      "currentValue": -681352.0,
+      "currentPeriod": "2026-06-30",
+      "currentForm": "10-Q",
+      "currentAccession": "0001193125-26-346822",
+      "priorValue": -373484.0,
+      "priorPeriod": "2026-03-31",
+      "priorForm": "10-Q",
+      "priorAccession": "0001193125-26-214833",
+      "delta": -307868.0,
+      "pctChange": -82.43137590900815,
+      "verified": true
+    }
+  ],
+  "riskDeltas": [],
+  "materialEvents": [
+    {
+      "item": "8.01",
+      "event": "Item\u20098.01",
+      "date": "2026-03-16",
+      "significance": "Current report item disclosed in an 8-K.",
+      "evidenceId": "ev-9423bca5c5",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+      "cik": "0002092897",
+      "accession": "0001193125-26-108609"
+    },
+    {
+      "item": "9.01",
+      "event": "Item\u20099.01.",
+      "date": "2026-03-16",
+      "significance": "Current report item disclosed in an 8-K.",
+      "evidenceId": "ev-f299805a21",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092897/000119312526108609/d109662d8k.htm",
+      "cik": "0002092897",
+      "accession": "0001193125-26-108609"
+    }
+  ],
+  "coverage": {
+    "federalRegister": {
+      "status": "empty",
+      "query": "\"Armada Acquisition Corp. III\" OR AACIW (securities OR disclosure OR export OR semiconductor OR automotive)",
+      "retrievedAt": "2026-08-25T09:08:22Z",
+      "ticker": "AACIW",
+      "cik": "0002092897"
+    }
+  }
+}
