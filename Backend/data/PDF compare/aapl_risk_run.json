@@ -1,0 +1,230 @@
+{
+  "id": "run-41b6c8b2",
+  "name": "AAPL Risk Factor Changes",
+  "status": "needs_approval",
+  "startedAt": "2026-08-25T12:45:20Z",
+  "completedAt": "2026-08-25T12:50:02Z",
+  "companies": [
+    "AAPL"
+  ],
+  "ciks": [
+    "0000320193"
+  ],
+  "filings": 3,
+  "federalRegisterItems": 0,
+  "conflicts": 0,
+  "sample": false,
+  "dataSource": "live",
+  "analysisType": "risk_factor_changes",
+  "analysisTitle": "Risk Factor Changes",
+  "comparisonPeriod": "prior_comparable",
+  "sourcesRetrievedAt": "2026-08-25T12:45:53Z",
+  "failedStage": null,
+  "error": null,
+  "insufficientEvidence": false,
+  "timeline": [
+    {
+      "id": "s1",
+      "label": "Plan scope",
+      "lane": "orchestration",
+      "status": "complete",
+      "detail": "Risk Factor Changes \u00b7 AAPL",
+      "startedAt": "12:45:21",
+      "completedAt": "12:45:53"
+    },
+    {
+      "id": "s2",
+      "label": "Collect sources",
+      "lane": "collection",
+      "status": "complete",
+      "detail": "3 filings, 0 Federal Register notices, 0 section changes",
+      "startedAt": "12:45:53",
+      "completedAt": "12:45:54"
+    },
+    {
+      "id": "s3",
+      "label": "Compare filing language",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Filing language reviewed",
+      "startedAt": "12:45:54",
+      "completedAt": "12:46:21"
+    },
+    {
+      "id": "s4",
+      "label": "Check reported numbers",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Numbers lane not required for this task",
+      "startedAt": "12:45:54",
+      "completedAt": "12:46:21"
+    },
+    {
+      "id": "s5",
+      "label": "Assess regulatory exposure",
+      "lane": "analyst",
+      "status": "complete",
+      "detail": "Regulatory coverage recorded",
+      "startedAt": "12:45:54",
+      "completedAt": "12:46:21"
+    },
+    {
+      "id": "s6",
+      "label": "Verify evidence",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Verified findings \u00b7 0 conflicts flagged",
+      "startedAt": "12:46:21",
+      "completedAt": "12:46:21"
+    },
+    {
+      "id": "s7",
+      "label": "Synthesize report",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Structured report synthesized",
+      "startedAt": "12:46:21",
+      "completedAt": "12:50:02"
+    },
+    {
+      "id": "s8",
+      "label": "Validate report",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Report validated against allowed evidence",
+      "startedAt": "12:50:02",
+      "completedAt": "12:50:02"
+    },
+    {
+      "id": "s9",
+      "label": "Safety check",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Safety check: requireapproval",
+      "startedAt": "12:50:02",
+      "completedAt": "12:50:02"
+    },
+    {
+      "id": "s10",
+      "label": "Prepare for review",
+      "lane": "control",
+      "status": "complete",
+      "detail": "Report ready for human review",
+      "startedAt": "12:50:02",
+      "completedAt": "12:50:02"
+    }
+  ],
+  "liveFilings": [
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-Q",
+      "filingDate": "2026-07-31",
+      "accession": "0000320193-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "role": "current",
+      "roleLabel": "Current 10-Q (Item 1A)"
+    },
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-Q",
+      "filingDate": "2026-05-01",
+      "accession": "0000320193-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+      "role": "contextual",
+      "roleLabel": "Referenced prior 10-Q (Item 1A)"
+    },
+    {
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "form": "10-K",
+      "filingDate": "2025-10-31",
+      "accession": "0000320193-25-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "role": "comparable",
+      "roleLabel": "FY annual 10-K (Item 1A baseline)"
+    }
+  ],
+  "coverage": {
+    "item1A": {
+      "status": "complete",
+      "completeComparison": true,
+      "filings": {
+        "current_10q": "0000320193-26-000020",
+        "prior_10q": "0000320193-26-000013",
+        "annual_10k": "0000320193-25-000079"
+      }
+    }
+  },
+  "kpiRows": [],
+  "riskDeltas": [
+    {
+      "changeType": "modified",
+      "heading": "Item 1A vs annual 10-K",
+      "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c",
+      "evidenceId": "ev-855a55d99e",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "priorAccession": "0000320193-25-000079",
+      "filingDate": "2026-07-31",
+      "filingsCompared": {
+        "current_10q": "0000320193-26-000020",
+        "prior_10q": "0000320193-26-000013",
+        "annual_10k": "0000320193-25-000079"
+      },
+      "themes": [
+        "component_constraints_costs",
+        "trend_intensification",
+        "ai_ml_computing",
+        "cloud_capacity",
+        "lead_times",
+        "business_impact"
+      ],
+      "themeLabels": [
+        "Component constraints/costs",
+        "Trend intensification",
+        "AI/ML computing resources",
+        "Cloud capacity",
+        "Lead times",
+        "Business impact"
+      ]
+    },
+    {
+      "changeType": "modified",
+      "heading": "Item 1A current 10-Q vs prior 10-Q",
+      "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c",
+      "evidenceId": "ev-855a55d99e",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "priorAccession": "0000320193-25-000079",
+      "filingDate": "2026-07-31",
+      "filingsCompared": {
+        "current_10q": "0000320193-26-000020",
+        "prior_10q": "0000320193-26-000013",
+        "annual_10k": "0000320193-25-000079"
+      },
+      "themes": [
+        "component_constraints_costs",
+        "trend_intensification",
+        "ai_ml_computing",
+        "cloud_capacity",
+        "lead_times",
+        "business_impact"
+      ],
+      "themeLabels": [
+        "Component constraints/costs",
+        "Trend intensification",
+        "AI/ML computing resources",
+        "Cloud capacity",
+        "Lead times",
+        "Business impact"
+      ]
+    }
+  ],
+  "materialEvents": []
+}

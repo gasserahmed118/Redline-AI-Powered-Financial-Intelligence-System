@@ -1,0 +1,199 @@
+{
+  "runId": "run-93df8fda",
+  "mode": "live",
+  "dataSource": "live",
+  "modelResolved": "nvidia/nemotron-3-super-120b-a12b:free",
+  "planSlot": "E",
+  "routerTrace": [
+    {
+      "slot": "A",
+      "model": "minimax/minimax-m3:free",
+      "ok": true,
+      "reason": "accepted",
+      "latencyMs": 0
+    },
+    {
+      "slot": "A",
+      "model": "minimax/minimax-m3:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "B",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "ok": true,
+      "reason": "accepted",
+      "latencyMs": 0
+    },
+    {
+      "slot": "B",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "C",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "ok": true,
+      "reason": "accepted",
+      "latencyMs": 0
+    },
+    {
+      "slot": "C",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "D",
+      "model": "google/gemma-4-31b-it:free",
+      "ok": true,
+      "reason": "accepted",
+      "latencyMs": 0
+    },
+    {
+      "slot": "D",
+      "model": "google/gemma-4-31b-it:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": true,
+      "reason": "accepted",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    },
+    {
+      "slot": "E",
+      "model": "nvidia/nemotron-3-super-120b-a12b:free",
+      "ok": false,
+      "reason": "RuntimeError",
+      "latencyMs": 0
+    }
+  ],
+  "failedStage": null
+}

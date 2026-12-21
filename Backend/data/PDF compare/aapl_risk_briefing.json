@@ -1,0 +1,366 @@
+{
+  "runId": "run-41b6c8b2",
+  "title": "Risk Factor Changes \u00b7 AAPL",
+  "generatedAt": "2026-08-25T12:46:21Z",
+  "executiveSummary": "Risk Factor Changes for AAPL. 4 evidence-linked findings are ready for review. Risk factor comparison covers 2 Item 1A comparison(s): Item 1A vs annual 10-K, Item 1A current 10-Q vs prior 10-Q. Substantive themes evidenced: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+  "claims": [
+    {
+      "id": "clm-1",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Source-supported inference \u00b7 medium confidence",
+      "text": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commerc",
+      "whyItMatters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup \u2014 confirm which.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Confirm: Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient qu"
+      ],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": []
+    },
+    {
+      "id": "clm-2",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "medium",
+      "priorityRationale": "Source-supported inference \u00b7 medium confidence",
+      "text": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commerc",
+      "whyItMatters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup \u2014 confirm which.",
+      "whyItMattersKind": "inference",
+      "followUps": [
+        "Confirm: Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient qu"
+      ],
+      "badges": [
+        {
+          "state": "source_supported",
+          "count": 1
+        }
+      ],
+      "citations": []
+    },
+    {
+      "id": "clm-3",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "high",
+      "priorityRationale": "Verified source fact \u00b7 high confidence",
+      "text": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c Themes: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+      "whyItMatters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup.",
+      "whyItMattersKind": "inference",
+      "followUps": [],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "Source",
+          "label": "Source",
+          "source": "Source",
+          "type": "edgar_html",
+          "section": "",
+          "url": "",
+          "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech",
+          "cik": "0000320193"
+        },
+        {
+          "id": "0000320193-26-000020",
+          "label": "Current 10-Q (Item 1A)",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "Current 10-Q (Item 1A)",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech",
+          "cik": "0000320193"
+        }
+      ]
+    },
+    {
+      "id": "clm-4",
+      "company": "AAPL",
+      "cik": "0000320193",
+      "severity": "high",
+      "priorityRationale": "Verified source fact \u00b7 high confidence",
+      "text": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c Themes: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+      "whyItMatters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup.",
+      "whyItMattersKind": "inference",
+      "followUps": [],
+      "badges": [
+        {
+          "state": "xbrl_verified",
+          "count": 1
+        }
+      ],
+      "citations": [
+        {
+          "id": "Source",
+          "label": "Source",
+          "source": "Source",
+          "type": "edgar_html",
+          "section": "",
+          "url": "",
+          "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech",
+          "cik": "0000320193"
+        },
+        {
+          "id": "0000320193-26-000020",
+          "label": "Current 10-Q (Item 1A)",
+          "source": "0000320193-26-000020",
+          "type": "edgar_html",
+          "section": "Current 10-Q (Item 1A)",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech",
+          "cik": "0000320193"
+        }
+      ]
+    }
+  ],
+  "analysisType": "risk_factor_changes",
+  "analysisTitle": "Risk Factor Changes",
+  "comparisonPeriod": "prior_comparable",
+  "analysisKind": "live",
+  "kpiRows": [],
+  "reportDocument": {
+    "meta": {
+      "company_name": "Apple Inc.",
+      "ticker": "AAPL",
+      "cik": "0000320193",
+      "analysis_type": "risk_factor_changes",
+      "analysis_title": "Risk Factor Changes",
+      "comparison_mode": "prior_comparable",
+      "generated_at": "2026-08-25T12:46:21Z",
+      "analysis_kind": "live",
+      "audience_roles": [
+        "Legal Counsel",
+        "Risk & Compliance"
+      ]
+    },
+    "executive_summary": "Risk Factor Changes for AAPL. 4 evidence-linked findings are ready for review. Risk factor comparison covers 2 Item 1A comparison(s): Item 1A vs annual 10-K, Item 1A current 10-Q vs prior 10-Q. Substantive themes evidenced: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+    "kpi_comparisons": [],
+    "findings": [
+      {
+        "title": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient qu",
+        "body": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commerc",
+        "why_it_matters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup \u2014 confirm which.",
+        "fact_or_inference": "inference",
+        "confidence": "medium",
+        "source_ids": [],
+        "status": "unverified",
+        "category": "risk_factor",
+        "severity": "medium",
+        "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech"
+      },
+      {
+        "title": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient qu",
+        "body": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commerc",
+        "why_it_matters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup \u2014 confirm which.",
+        "fact_or_inference": "inference",
+        "confidence": "medium",
+        "source_ids": [],
+        "status": "unverified",
+        "category": "risk_factor",
+        "severity": "medium",
+        "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech"
+      },
+      {
+        "title": "Modified \u00b7 Item 1A vs annual 10-K",
+        "body": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c Themes: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+        "why_it_matters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup.",
+        "fact_or_inference": "fact",
+        "confidence": "high",
+        "source_ids": [
+          "ev-855a55d99e",
+          "src-0000320193-26-000020"
+        ],
+        "status": "verified",
+        "category": "modified",
+        "severity": "high",
+        "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech"
+      },
+      {
+        "title": "Modified \u00b7 Item 1A current 10-Q vs prior 10-Q",
+        "body": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c Themes: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+        "why_it_matters": "Added or rewritten risk language can signal a new exposure or a drafting cleanup.",
+        "fact_or_inference": "fact",
+        "confidence": "high",
+        "source_ids": [
+          "ev-855a55d99e",
+          "src-0000320193-26-000020"
+        ],
+        "status": "verified",
+        "category": "modified",
+        "severity": "high",
+        "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the tech"
+      }
+    ],
+    "analyst_actions": [
+      "Confirm: Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient qu"
+    ],
+    "recommended_audience_roles": [
+      "Legal Counsel",
+      "Risk & Compliance"
+    ],
+    "sources": [
+      {
+        "source_id": "src-0000320193-26-000020",
+        "form": "10-Q",
+        "filing_date": "2026-07-31",
+        "accession": "0000320193-26-000020",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+        "role": "current",
+        "label": "Current 10-Q (Item 1A)",
+        "role_display": "Current filing"
+      },
+      {
+        "source_id": "src-0000320193-26-000013",
+        "form": "10-Q",
+        "filing_date": "2026-05-01",
+        "accession": "0000320193-26-000013",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+        "role": "contextual",
+        "label": "Referenced prior 10-Q (Item 1A)",
+        "role_display": "Reference material"
+      },
+      {
+        "source_id": "src-0000320193-25-000079",
+        "form": "10-K",
+        "filing_date": "2025-10-31",
+        "accession": "0000320193-25-000079",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+        "role": "comparable",
+        "label": "FY annual 10-K (Item 1A baseline)",
+        "role_display": "Prior comparable"
+      }
+    ],
+    "coverage_notes": [
+      "Risk factor comparison covers 2 Item 1A comparison(s): Item 1A vs annual 10-K, Item 1A current 10-Q vs prior 10-Q. Substantive themes evidenced: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+      "OpenRouter narrative synthesis was unavailable after PLAN A\u2013E failover; this report uses verified deterministic assembly from retrieved filings."
+    ]
+  },
+  "recommendedAudienceRoles": [
+    "Legal Counsel",
+    "Risk & Compliance"
+  ],
+  "analystActions": [
+    "Confirm: Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient qu"
+  ],
+  "coverageNotes": [
+    "Risk factor comparison covers 2 Item 1A comparison(s): Item 1A vs annual 10-K, Item 1A current 10-Q vs prior 10-Q. Substantive themes evidenced: Component constraints/costs, Trend intensification, AI/ML computing resources, Cloud capacity, Lead times, Business impact.",
+    "OpenRouter narrative synthesis was unavailable after PLAN A\u2013E failover; this report uses verified deterministic assembly from retrieved filings."
+  ],
+  "sources": [
+    {
+      "label": "Current 10-Q (Item 1A)",
+      "form": "10-Q",
+      "filingDate": "2026-07-31",
+      "accession": "0000320193-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "role": "Current filing"
+    },
+    {
+      "label": "Referenced prior 10-Q (Item 1A)",
+      "form": "10-Q",
+      "filingDate": "2026-05-01",
+      "accession": "0000320193-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+      "role": "Reference material"
+    },
+    {
+      "label": "FY annual 10-K (Item 1A baseline)",
+      "form": "10-K",
+      "filingDate": "2025-10-31",
+      "accession": "0000320193-25-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "role": "Prior comparable"
+    }
+  ],
+  "riskDeltas": [
+    {
+      "changeType": "modified",
+      "heading": "Item 1A vs annual 10-K",
+      "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c",
+      "evidenceId": "ev-855a55d99e",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "priorAccession": "0000320193-25-000079",
+      "filingDate": "2026-07-31",
+      "filingsCompared": {
+        "current_10q": "0000320193-26-000020",
+        "prior_10q": "0000320193-26-000013",
+        "annual_10k": "0000320193-25-000079"
+      },
+      "themes": [
+        "component_constraints_costs",
+        "trend_intensification",
+        "ai_ml_computing",
+        "cloud_capacity",
+        "lead_times",
+        "business_impact"
+      ],
+      "themeLabels": [
+        "Component constraints/costs",
+        "Trend intensification",
+        "AI/ML computing resources",
+        "Cloud capacity",
+        "Lead times",
+        "Business impact"
+      ]
+    },
+    {
+      "changeType": "modified",
+      "heading": "Item 1A current 10-Q vs prior 10-Q",
+      "excerpt": "Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. Demand for cloud computing and artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. The Company expects these trends to intensify, which may materially adversely impact the Company\u2019s revenue, costs, gross margin, results of operations and financial condition. | Change summary: Added: Item 1A of the second quarter 2026 Form 10-Q , which are incorporated by reference herein, there have been no material changes to the Company\u2019s risk factors since the 2025 Form 10-K. Future operating results depend upon the Company\u2019s ability to obtain components and computing resources in sufficient quantities and on commercially reasonable terms. The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price. For example, the Company is experiencing a period of supply constraints and increasing costs for c",
+      "evidenceId": "ev-855a55d99e",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "priorUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "cik": "0000320193",
+      "accession": "0000320193-26-000020",
+      "priorAccession": "0000320193-25-000079",
+      "filingDate": "2026-07-31",
+      "filingsCompared": {
+        "current_10q": "0000320193-26-000020",
+        "prior_10q": "0000320193-26-000013",
+        "annual_10k": "0000320193-25-000079"
+      },
+      "themes": [
+        "component_constraints_costs",
+        "trend_intensification",
+        "ai_ml_computing",
+        "cloud_capacity",
+        "lead_times",
+        "business_impact"
+      ],
+      "themeLabels": [
+        "Component constraints/costs",
+        "Trend intensification",
+        "AI/ML computing resources",
+        "Cloud capacity",
+        "Lead times",
+        "Business impact"
+      ]
+    }
+  ],
+  "materialEvents": [],
+  "coverage": {
+    "item1A": {
+      "status": "complete",
+      "completeComparison": true,
+      "filings": {
+        "current_10q": "0000320193-26-000020",
+        "prior_10q": "0000320193-26-000013",
+        "annual_10k": "0000320193-25-000079"
+      }
+    }
+  },
+  "sourcesRetrievedAt": "2026-08-25T12:45:53Z"
+}
